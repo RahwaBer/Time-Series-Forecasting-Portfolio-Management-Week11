@@ -122,3 +122,46 @@ In this task, we used the trained models from **Task 2** (ARIMA, SARIMA, or LSTM
 * **Keras / TensorFlow** – LSTM implementation
 
 ---
+
+# Task 4 – Portfolio Optimization Based on Forecast
+
+## **Objective**
+
+In this task, we apply **Modern Portfolio Theory (MPT)** to construct an optimal portfolio consisting of **Tesla (TSLA)**, **Vanguard Total Bond Market ETF (BND)**, and **SPDR S\&P 500 ETF (SPY)**.
+The optimization uses a forecasted return for TSLA (from Task 2) and historical performance data for BND and SPY to identify portfolios that balance risk and return effectively.
+
+---
+
+## **Steps Performed**
+
+### **1. Expected Returns**
+
+* **TSLA**: The expected return is taken from the **best-performing forecast model** in Task 2.
+* **BND & SPY**: Expected returns are calculated as **annualized historical average daily returns**.
+
+---
+
+### **2. Covariance Matrix**
+
+* Calculated from historical daily returns of TSLA, BND, and SPY.
+* Captures how the assets move together — essential for portfolio risk estimation.
+
+---
+
+### **3. Portfolio Optimization**
+
+Using the **expected returns vector** and **covariance matrix**:
+
+* Generated the **Efficient Frontier**, which represents the set of optimal portfolios offering the highest return for each risk level.
+* Applied a simulation approach to evaluate many possible weight combinations.
+
+---
+
+### **4. Key Portfolios Identified**
+
+* **Maximum Sharpe Ratio Portfolio (Tangency Portfolio)**:
+  Portfolio with the highest risk-adjusted return.
+* **Minimum Volatility Portfolio**:
+  Portfolio with the lowest total risk.
+
+---

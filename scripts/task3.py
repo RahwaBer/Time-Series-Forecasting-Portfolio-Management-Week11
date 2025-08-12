@@ -21,7 +21,7 @@ from tensorflow.keras.callbacks import EarlyStopping
 # -------------------------------
 # User parameters
 # -------------------------------
-CSV_PATH = "gmf_assets.csv"   
+CSV_PATH = "../src/gmf_assets.csv"   
 ASSET = "TSLA"
 DATE_COL = "Date"
 CLOSE_COL = "Close"
