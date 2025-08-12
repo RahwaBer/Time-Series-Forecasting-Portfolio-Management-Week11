@@ -31,3 +31,27 @@ This task involved performing a comprehensive Exploratory Data Analysis (EDA) on
 * TSLA carries the highest financial risk (highest VaR and standard deviation), but also has the potential for higher returns, as shown by its Sharpe Ratio.
 
 ---
+
+### 📈 Task 2: Time Series Forecasting of Tesla Stock Prices
+
+In Task 2, we developed and compared two different time series forecasting models to predict Tesla’s future stock prices:
+
+* **Statistical Model**: ARIMA (AutoRegressive Integrated Moving Average)
+* **Deep Learning Model**: LSTM (Long Short-Term Memory Neural Network)
+
+#### 🔧 Model Building & Optimization
+
+* For ARIMA, we used **auto\_arima** to select the optimal (p, d, q) parameters.
+* For LSTM, we experimented with different architectures and hyperparameters, including the number of layers, neurons, epochs, and batch size.
+
+#### 🔮 Forecasting & Evaluation
+
+* Both models were used to forecast stock prices over the test set period.
+* Their performance was evaluated using:
+
+  * **MAE (Mean Absolute Error)**
+  * **RMSE (Root Mean Squared Error)**
+  * **MAPE (Mean Absolute Percentage Error)**
+
+---
+
