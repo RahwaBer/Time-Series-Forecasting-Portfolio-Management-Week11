@@ -165,3 +165,50 @@ Using the **expected returns vector** and **covariance matrix**:
   Portfolio with the lowest total risk.
 
 ---
+
+# Task 5 – Strategy Backtesting
+
+## Objective
+
+The purpose of this task is to **validate the performance** of the proposed investment strategy by simulating its returns over a historical period and comparing it with a benchmark portfolio. This helps assess whether the model-driven approach adds value over a simple baseline strategy.
+
+---
+
+## Steps
+
+### 1. **Backtesting Period**
+
+* Selected the **last year of the dataset** as the backtesting window.
+
+### 2. **Benchmark Definition**
+
+* Created a **static 60% SPY / 40% BND** benchmark portfolio to compare against the strategy.
+* This serves as a simple, well-known allocation baseline.
+
+### 3. **Strategy Simulation**
+
+* Started with the **optimal portfolio weights** obtained from **Task 4**.
+* Simulated holding this portfolio for the backtesting period.
+* For simplicity:
+
+  * Held initial weights for the full year
+  * (Optional) Monthly rebalancing could be tested in future improvements.
+
+### 4. **Performance Analysis**
+
+* Calculated **cumulative returns** for both the strategy and the benchmark.
+* Plotted performance curves to visually compare growth over time.
+* Measured performance using:
+
+  * **Sharpe Ratio** – risk-adjusted return
+  * **Total Return** – overall portfolio gain/loss
+
+---
+
+## Results Summary
+
+* The backtest provided an initial comparison between the **model-driven strategy** and the **benchmark**.
+* Performance metrics and cumulative return plots were analyzed to see if the strategy consistently outperformed.
+* Findings give an early indication of the **viability** of the forecasting-based approach.
+
+---
