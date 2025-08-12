@@ -55,3 +55,70 @@ In Task 2, we developed and compared two different time series forecasting model
 
 ---
 
+# **Task 3 – Forecast Future Market Trends**
+
+## **Objective**
+
+In this task, we used the trained models from **Task 2** (ARIMA, SARIMA, or LSTM) to forecast **Tesla’s future stock prices** over a period of **6–12 months**. The main goal was to predict future price movements, visualize the forecasts with confidence intervals, and provide analytical insights into potential market trends, volatility, and risks.
+
+---
+
+## **Steps Performed**
+
+### **1. Model-Based Forecasting**
+
+* Loaded the **best-performing model** from Task 2 (ARIMA, SARIMA, or LSTM).
+* Generated forecasts for the next **6–12 months** based on historical Tesla stock price data.
+
+---
+
+### **2. Visualization**
+
+* Plotted historical stock prices alongside the forecasted values.
+* Included **confidence intervals** to indicate the expected uncertainty in the predictions.
+* Highlighted how the uncertainty changes as the forecast horizon increases.
+
+---
+
+### **3. Forecast Analysis**
+
+#### **Trend Analysis**
+
+* Checked for **long-term trends** (upward, downward, or stable movement).
+* Identified patterns and potential anomalies in predicted price behavior.
+
+#### **Volatility & Risk**
+
+* Analyzed the **width of the confidence intervals** over time.
+* Observed that intervals typically **widen** for longer-term forecasts, indicating reduced certainty.
+* Discussed implications of forecast uncertainty on investment decisions.
+
+#### **Market Opportunities & Risks**
+
+* Opportunities:
+
+  * If trends indicated price growth, this could represent potential investment opportunities.
+* Risks:
+
+  * High volatility or declining trends may signal the need for caution.
+
+---
+
+## **Key Insights**
+
+* **Short-term forecasts** tend to be more accurate with narrower confidence intervals.
+* **Long-term predictions** carry more uncertainty, making them less reliable for precise investment timing.
+* Market behavior can shift rapidly due to external factors, so forecasts should be used with **risk management** in mind.
+
+---
+
+## **Technologies Used**
+
+* **Python**
+* **pandas** – data processing
+* **numpy** – numerical computation
+* **matplotlib / seaborn** – visualization
+* **statsmodels** – ARIMA & SARIMA modeling
+* **Keras / TensorFlow** – LSTM implementation
+
+---
